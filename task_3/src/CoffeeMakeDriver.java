@@ -1,5 +1,3 @@
-package PACKAGE_NAME;
-
 public class CoffeeMakeDriver {
     public static void main(String[] args) {
         CoffeeMaker myCoffeeMaker = new CoffeeMaker();
