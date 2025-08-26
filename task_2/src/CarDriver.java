@@ -1,5 +1,3 @@
-package PACKAGE_NAME;
-
 public class CarDriver {
     public static void main(String[] args) {
         Car myCar = new Car("Toyota Corolla");
