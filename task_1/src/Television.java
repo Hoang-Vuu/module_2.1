@@ -1,5 +1,3 @@
-package PACKAGE_NAME;
-
 public class Television {
     private int channel;
     private boolean on;
