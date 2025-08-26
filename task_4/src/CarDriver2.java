@@ -1,5 +1,3 @@
-package PACKAGE_NAME;
-
 public class CarDriver2 {
     public static void main(String[] args) {
         Car2 myCar;
